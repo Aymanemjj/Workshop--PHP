@@ -1,11 +1,12 @@
 <?php
 
 
-require 'config/db.php';
-require 'config/queries.php';
+require '../config/db.php';
+require '../config/queries.php';
 
-function creatContact($conn, $data, $stmt){
 
+
+function creatContact($data, $stmt){
     $stmt->execute([
         $data['firstname'],
         $data['lastname'],
